@@ -4,7 +4,7 @@ UIKit 은 UI 구성에 필요한 오브젝트들을 지원하는 프레임워크
 하지만 엔티티는 UI 와는 관련없이 독립된 존재로써 의미를 가져야하기 때문에 UIKit 을 포함하지 않아 가벼운 상태를 유지해야 한다.
 ### UIKit 의 오브젝트로 변환이 필요한 경우 ViewController 에서 변환하여 사용한다.
 엔티티가 가지고 있는 데이터가 UIImage, UIColor 등 UIKit 오브젝트로 변환이 필요한 경우 View Layer 에서 변환하여 사용한다.  
-ViewModel 은 UI 관련 프레임워크를 포함하지 않아서 하나의 ViewModel 로 여러 View 를 만들 수 있어야한다.  
+ViewModel 은 UI 관련 프레임워크를 포함하지 않고, 하나의 ViewModel 로 여러 View 를 만들 수 있어야한다.  
 그러므로 UI 관련 프레임워크의 오브젝트로의 변환 의무는 ViewModel 에게 없다.
 #### ex)
 ``` mermaid
